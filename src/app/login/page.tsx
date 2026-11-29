@@ -55,6 +55,13 @@ export default function LoginPage() {
           <p><span className="font-semibold">Outcome — </span>shelves stay full, and nothing sells out unnoticed.</p>
         </div>
 
+        <div className="rounded-2xl border bg-card p-4 text-left text-sm">
+          <p>
+            <span className="font-semibold">Judge&apos;s path — </span>
+            any mobile number, any OTP — you&apos;re in the dashboard; it&apos;s a demo login.
+          </p>
+        </div>
+
         <Card className="border-2 shadow-2xl">
           <CardHeader>
             <CardTitle className="text-xl">
@@ -157,6 +164,13 @@ export default function LoginPage() {
             </div>
           </CardContent>
         </Card>
+
+        <div className="rounded-2xl border bg-card p-4 text-left text-sm space-y-2">
+          <p className="font-semibold">Honest limits</p>
+          <p>• Demo login: no real OTP is sent to your phone, and the OTP you type is not checked — any mobile number and any OTP opens the dashboard.</p>
+          <p>• The stock lives in this app: what you add or change here is demo data inside Inventa, not a connection to a real shop&apos;s records or billing system.</p>
+          <p>• No counted results are claimed for this page — Inventa is a working demo you can try above, not a measured study.</p>
+        </div>
 
         <p className="text-center text-sm text-muted-foreground px-4">
           जारी रखने से आप हमारी शर्तों और निजता नीति से सहमत हैं
